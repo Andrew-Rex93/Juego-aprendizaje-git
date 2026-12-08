@@ -11,7 +11,7 @@
 
 ## Historial
 
-Proyecto desarrollado a partir de una plantilla de **GitHub Skills**. El proceso incluyó:
+Proyecto desarrollado a partir de una plantilla de ***GitHub Skills***. El proceso incluyó:
 
 - Configuración inicial y ajuste de parámetros del entorno.
 - Realización de los primeros *commits* y edición de los archivos del juego.
